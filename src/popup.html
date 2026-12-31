@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <title>门可罗雀</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header>
+      <h1 id="domain"></h1>
+      <button id="dashboard" class="icon" title="排行榜与数据面板" aria-label="排行榜与数据面板">
+        <svg viewBox="0 0 16 16"><rect x="2" y="2" width="5" height="5" rx="1" /><rect x="9" y="2" width="5" height="5" rx="1" /><rect x="2" y="9" width="5" height="5" rx="1" /><rect x="9" y="9" width="5" height="5" rx="1" /></svg>
+      </button>
+      <button id="refresh" class="icon" title="重新查询" aria-label="重新查询">
+        <svg viewBox="0 0 16 16"><path d="M13 8a5 5 0 1 1-1.5-3.6M13 2v3h-3" /></svg>
+      </button>
+      <button id="gear" class="icon" title="设置" aria-label="设置" aria-expanded="false">
+        <svg viewBox="0 0 16 16"><path d="M2 5h6m4 0h2M2 11h2m4 0h6" /><circle cx="10" cy="5" r="2" /><circle cx="6" cy="11" r="2" /></svg>
+      </button>
+    </header>
+    <main id="main"></main>
+    <form id="settings" hidden>
+      <label>Apify 密钥
+        <input id="token" type="password" autocomplete="off" spellcheck="false" />
+      </label>
+      <a href="https://console.apify.com/settings/integrations" target="_blank" rel="noreferrer">获取 Apify 密钥</a>
+      <label>Cloudflare 密钥（中国榜，免费）
+        <input id="cf-token" type="password" autocomplete="off" spellcheck="false" />
+      </label>
+      <a href="https://dash.cloudflare.com/profile/api-tokens" target="_blank" rel="noreferrer">获取 Cloudflare Radar 密钥</a>
+      <label class="row">每月查询上限 <input id="cap" type="number" min="0" step="100" /></label>
+      <button type="submit" class="primary">保存</button>
+    </form>
+    <footer>
+      <span id="usage"></span>
+      <div class="foot-right">
+        <label class="toggle" title="进入网页时自动查询；关闭后点插件图标才查">
+          <input id="auto" type="checkbox" />
+          <span class="track"></span>
+          <span>自动查询</span>
+        </label>
+        <span id="version"></span>
+      </div>
+    </footer>
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>

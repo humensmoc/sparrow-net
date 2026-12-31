@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <title>门可罗雀 · 流量面板</title>
+    <link rel="stylesheet" href="dashboard.css" />
+  </head>
+  <body>
+    <aside class="sidebar">
+      <div class="brand">
+        <span>门可罗雀</span>
+        <small id="version"></small>
+      </div>
+      <nav id="nav"></nav>
+      <div class="side-foot">
+        <span id="usage"></span>
+      </div>
+    </aside>
+    <div class="workspace">
+      <header class="topbar">
+        <h1 id="view-title"></h1>
+        <div class="top-actions">
+          <input id="search" type="search" placeholder="筛选域名…" autocomplete="off" spellcheck="false" />
+          <span id="meta" class="meta"></span>
+          <button id="refresh-top" class="btn" hidden>拉取榜单</button>
+        </div>
+      </header>
+      <div id="pills" class="pills" hidden></div>
+      <main id="content" class="content"></main>
+    </div>
+    <script type="module" src="dashboard.js"></script>
+  </body>
+</html>

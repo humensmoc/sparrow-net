@@ -1,0 +1,64 @@
+:root {
+  color-scheme: light dark;
+  --bg: #fff; --ink: #1c1f1d; --dim: #69706b; --line: #e3e6e3; --fill: #eef0ee; --accent: #1f7a4d; --down: #b3472f;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #1d1f1e; --ink: #eceeec; --dim: #9aa19c; --line: #343836; --fill: #2b2e2c; --accent: #58b888; --down: #e28a72; }
+}
+* { box-sizing: border-box; }
+html { scrollbar-width: thin; scrollbar-color: var(--line) transparent; }
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--line); border-radius: 3px; }
+[hidden] { display: none !important; }
+body { width: 300px; margin: 0; background: var(--bg); color: var(--ink); font: 13px/1.45 system-ui, "Microsoft YaHei", sans-serif; }
+header { display: flex; align-items: center; gap: 2px; padding: 10px 8px 0 14px; }
+h1 { flex: 1; min-width: 0; margin: 0; font-size: 13px; font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+button { font: inherit; color: inherit; cursor: pointer; }
+.icon { width: 28px; height: 28px; padding: 6px; border: 0; border-radius: 6px; background: none; color: var(--dim); }
+.icon:hover, .icon[aria-expanded="true"] { background: var(--fill); color: var(--ink); }
+.icon:disabled { opacity: .4; cursor: default; }
+svg { display: block; width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+main { padding: 2px 14px 12px; }
+.big { display: flex; align-items: baseline; gap: 8px; font-size: 30px; font-weight: 650; font-variant-numeric: tabular-nums; letter-spacing: -.02em; }
+.big small { font-size: 12px; font-weight: 500; letter-spacing: 0; color: var(--dim); }
+.big .up { color: var(--accent); }
+.big .down { color: var(--down); }
+.months { display: flex; align-items: flex-end; gap: 6px; height: 76px; margin: 8px 0 12px; }
+.months div { flex: 1; display: flex; flex-direction: column; justify-content: flex-end; height: 100%; font-size: 11px; color: var(--dim); text-align: center; }
+.months i { display: block; min-height: 2px; margin: 2px 0; background: var(--fill); border-radius: 3px; }
+.months div:last-child i { background: var(--accent); }
+dl { display: grid; grid-template-columns: auto auto; gap: 4px 12px; margin: 0; padding: 10px 0; border-top: 1px solid var(--line); }
+dl div { display: flex; justify-content: space-between; gap: 8px; padding: 1px 4px; margin: 0 -4px; border-radius: 4px; }
+dl div.link { cursor: pointer; }
+dl div.link:hover { background: var(--fill); }
+dl div.link:hover dt { color: var(--ink); }
+dt { color: var(--dim); }
+dd { margin: 0; font-variant-numeric: tabular-nums; }
+.share { padding: 10px 0 0; border-top: 1px solid var(--line); }
+.share + .share { margin-top: 10px; }
+.share div { display: grid; grid-template-columns: 72px 1fr 44px; align-items: center; gap: 8px; line-height: 1.7; padding: 0 4px; margin: 0 -4px; border-radius: 4px; }
+.share div.link { cursor: pointer; }
+.share div.link:hover { background: var(--fill); }
+.share i { height: 6px; border-radius: 3px; background: var(--accent); }
+.share b { font-weight: 400; text-align: right; font-variant-numeric: tabular-nums; }
+.note { margin: 6px 0 0; color: var(--dim); overflow-wrap: anywhere; }
+.primary { padding: 5px 14px; border: 0; border-radius: 6px; background: var(--accent); color: var(--bg); font-weight: 600; }
+form { display: grid; gap: 8px; padding: 12px 14px; border-top: 1px solid var(--line); }
+form label { display: grid; gap: 4px; }
+form .row { display: flex; align-items: center; justify-content: space-between; }
+form a { justify-self: start; color: var(--accent); }
+form .primary { justify-self: end; }
+input:not([type="checkbox"]) { font: inherit; color: inherit; padding: 5px 8px; border: 1px solid var(--line); border-radius: 6px; background: var(--bg); }
+input[type="number"] { width: 90px; }
+footer { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 7px 14px; border-top: 1px solid var(--line); font-size: 11px; color: var(--dim); }
+.foot-right { display: flex; align-items: center; gap: 10px; }
+.toggle { display: inline-flex; align-items: center; gap: 5px; cursor: pointer; user-select: none; color: var(--dim); }
+.toggle:hover { color: var(--ink); }
+.toggle input { position: absolute; opacity: 0; width: 0; height: 0; }
+.toggle .track { position: relative; width: 24px; height: 14px; border-radius: 7px; background: var(--line); transition: background .15s; }
+.toggle .track::after { content: ""; position: absolute; top: 2px; left: 2px; width: 10px; height: 10px; border-radius: 50%; background: var(--bg); transition: transform .15s; }
+.toggle input:checked + .track { background: var(--accent); }
+.toggle input:checked + .track::after { transform: translateX(10px); }
+.toggle input:focus-visible + .track { outline: 2px solid var(--accent); outline-offset: 1px; }
