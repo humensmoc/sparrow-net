@@ -3,7 +3,7 @@
   "name": "门可罗雀 Sparrow Net",
   "version": "0.0.5",
   "description": "在工具栏图标上显示当前网站的估算月访问量，并提供多维榜单仪表盘。",
-  "key": "",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAtu4PFjF6zpK7hBTN6pxH5nZ1erMU7llXASsbuuojjkAEO3EkpuOwq/FDDb1MEE1OJgwJ9COmsvvd1y4oFqlDfjt7Farq30qviu9dJI3+ys7TLDZPiG/l1LMdevO9acR0F7N+m2JcIsCl1tPwmFl81BxOHSL2pBJy+ZbkmfbyppL+EzynI5hIFaDJmVA24ECtoAM6Tea2x8JHXbP16HfG+kd0aupHmSL3G/8E5p2AEFQroizyNbOWV6h6sTDSBp0DlPgTu2OeYAlMOutWaO9Nzu5qt/MG7Kn79IQi40aQ76WlJvOHNbkE3IFeHF0j9fD9g4D/buerr7zb9BZf967/0wIDAQAB",
   "minimum_chrome_version": "116",
   "permissions": ["storage", "tabs"],
   "host_permissions": [
